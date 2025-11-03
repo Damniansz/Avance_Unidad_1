@@ -1,0 +1,54 @@
+// Conectar a la base de datos techstore
+use('techstore');
+// Limpieeza inicial para pruebas
+db.productos.drop();
+// Insertar datos a 3 prodcutos 
+db.productos.insertMany([
+    {
+    nombre: "Samsung A50",
+    sku: "SM-001",
+    precio: 250,
+    stock: 5,
+    fecha_creacion: new Date("2025-10-28"),
+    id_categoria: 1,
+    tipo: "Smartphone",
+    especificaciones: {
+      pantalla: "6.8 pulgadas AMOLED",
+      ram_gb: 4,
+      almacenamiento_gb: 128,
+      hz: 60
+    }
+  },
+  {
+    nombre: "Dell XPS 15 9530",
+    sku: "LPTP-DXPS15-512-SLV",
+    precio: 1899.99,
+    stock: 8,
+    fecha_creacion: new Date("2024-02-20"),
+    id_categoria: 2,
+    tipo: "Laptop",
+    especificaciones: {
+      cpu: "Intel Core i7-13700H",
+      ram_gb: 16,
+      peso_kg: 1.86,
+      ancho_cm: 34.4,
+      alto_cm: 23.0
+
+  }
+},
+{
+    nombre: "LG UltraGear 27GN950",
+    sku: "MNTR-LG27-4K-144",
+    precio: 799.99,
+    stock: 12,
+    fecha_creacion: new Date("2024-03-10"),
+    id_categoria: 3,
+    tipo: "Monitor",
+    especificaciones: {
+
+      resolucion: "3840x2160 (4K)",
+      tamano_pulgadas: 27,
+      hz: 144  
+    }
+}
+]);
